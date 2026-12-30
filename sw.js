@@ -1,4 +1,4 @@
-const APP_VERSION = '2.0.0';
+const APP_VERSION = '0.0.3';
 const STATIC_CACHE = `rota-certa-static-v${APP_VERSION}`;
 const DATA_CACHE = `rota-certa-data-v${APP_VERSION}`;
 
