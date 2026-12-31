@@ -2530,5 +2530,35 @@
     });
     registerPwaServiceWorker();
   </script>
+  // Quando escolhe perfil ou clica em um botão/aba importante
+window.rcTrack('perfil_selecionado', { perfil: 'A' });
+window.rcTrack('clique_botao', { botao: 'iniciar_blitz', tela: 'home' });
+
+// Quando uma pergunta é exibida
+window.rcTrack('questao_vista', {
+  id_questao: q.id,        // ex.: 'PED-001' (evite texto inteiro)
+  perfil: perfilAtual,
+  modulo: q.modulo
+});
+
+// Quando o amigo responde a pergunta
+window.rcTrack('questao_respondida', {
+  id_questao: q.id,
+  perfil: perfilAtual,
+  modulo: q.modulo,
+  alternativa: letraEscolhida,     // ex.: 'B'
+  correta: acertou ? 'sim' : 'nao'
+});
+
+// Quando termina um simulado ou blitz
+window.rcTrack('simulado_concluido', {
+  perfil: perfilAtual,
+  acertos: totalAcertos,
+  total: totalQuestoes
+});
+  document.addEventListener('click', (e) => {
+  const btn = e.target.closest('[data-track]');
+  if (btn) window.rcTrack('clique_botao', { botao: btn.dataset.track });
+});
 </body>
 </html>
