@@ -538,7 +538,7 @@
 
   <script>
     /*************************************************************************
-     * 1. DATA-DRIVEN PROFILE CONFIG (SCHEMA v0.0.3)
+     * 1. DATA-DRIVEN PROFILE CONFIG (SCHEMA v0.0.4)
      *************************************************************************/
     const perfis_config = {
       PEDESTRE: { id: 'PEDESTRE', nome: 'Pedestre', curto: 'Pedestre', status: 'ativo', avatar: 'pedestre', zona_mapa: 'desvio_pedestre', hud_metrica: 'Alertas', hud_limite: 4, erro_peso: 1, icone: '🚶', cor: '#14B8A6' },
@@ -739,7 +739,7 @@
     };
 
     /*************************************************************************
-     * 4. EMBEDDED SCHEMA v0.0.3 QUESTION BANK (36 CTB QUESTIONS)
+     * 4. EMBEDDED SCHEMA v0.0.4 QUESTION BANK (36 CTB QUESTIONS)
      *************************************************************************/
     const EMBEDDED_BANK = {
       schema_version: '0.0.3',
@@ -1275,7 +1275,7 @@
     });
 
     let state = loadState();
-    let activeBank = { fonte: 'embutido', schema_version: '0.0.3', atualizado_em: '2026-12-30', questoes: [] };
+    let activeBank = { fonte: 'embutido', schema_version: '0.0.4', atualizado_em: '2026-12-31', questoes: [] };
     let ALL_QUESTIONS = {};
     let MAP_STOPS = [];
 
@@ -1338,7 +1338,7 @@
       }
       return {
         valid: valid.length > 0,
-        schema_version: raw.schema_version || '0.0.3',
+        schema_version: raw.schema_version || '0.0.4',
         atualizado_em: raw.atualizado_em || new Date().toISOString().slice(0, 10),
         questoes: valid
       };
