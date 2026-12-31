@@ -2,7 +2,7 @@
 
 Aplicativo web progressivo (**PWA**) offline-first para aprender as leis de trânsito brasileiras (**CTB**) com navegação estilo GPS, trilhas por perfil de usuário e tutor IA socrático.
 
-## Perfis e arquitetura (Schema v2.0.0)
+## Perfis e arquitetura (Schema v0.0.3)
 
 O conteúdo é dirigido por dados (`perfis_config`), permitindo compartilhar regras comuns e expandir facilmente:
 
